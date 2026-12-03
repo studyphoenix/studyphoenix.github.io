@@ -1,0 +1,15 @@
+#UI Optimization
+
+We have decided to concentrate us on one of our three modes for our optimization which is the Student Mode with its flashcards. 
+Realizing that choosing suitable flashcards to learn is in no way trivial, we had the objective to optimize this. 
+For us, it was important to optimize the retention of the flashcards but still give the user a good diversity of subtopics. 
+But we can't always guarantee both. As having only one subtopic with flashcards that need to be revised will eliminate diversity 
+and always having a fair diversity will negatively influence retention. Thus, we chose an optimization that in ideal situations grants both 
+but will ultimately favor retention above diversity. (Detailed information about our optimization can be found here: "link to ui optimization report")
+
+We captured this optimization model as an Integer Linear Programing model in Python 
+with the ILP solver Gurobi. (ILP model with Gurobi can be seen here: "link to notebook")
+
+For our final design we had to add a score system for every flashcard to monitor its importance for the user. 
+The importance changes with every answer to the flashcard and also updates when the flashcard wasn't chosen for many rounds. 
+This is not directly a part of the ILP but still essential to give an optimal solution to our problem. 
