@@ -6,7 +6,7 @@ For us, it was important to optimize the retention of the flashcards but still g
 as having only one subtopic with flashcards that need to be revised will inherently eliminate diversity
 and always having a fair diversity typically negatively influences retention.
 Thus, we chose an optimization that in ideal situations grants both 
-but will ultimately favor retention above diversity. (Detailed information about our optimization can be found here: "link to ui optimization report")
+but will ultimately favor retention above diversity. (Detailed information about our optimization can be found [here](https://github.com/studyphoenix/ui-optimization))
 
 We captured this optimization model as an Integer Linear Programing model in Python 
 with the ILP solver Gurobi. (ILP model with Gurobi can be seen here: "link to notebook")
