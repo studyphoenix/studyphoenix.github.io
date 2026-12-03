@@ -9,7 +9,7 @@ Thus, we chose an optimization that in ideal situations grants both
 but will ultimately favor retention above diversity. (Detailed information about our optimization can be found [here](https://github.com/studyphoenix/ui-optimization))
 
 We captured this optimization model as an Integer Linear Programing model in Python 
-with the ILP solver Gurobi. (ILP model with Gurobi can be seen here: "link to notebook")
+with the ILP solver Gurobi. (ILP model with Gurobi can be seen [here](https://github.com/studyphoenix/ui-optimization))
 
 For our final design we had to add a score system for every flashcard to monitor its importance for the user. 
 The importance changes with every answer to the flashcard and also updates when the flashcard wasn't chosen for many rounds. 
