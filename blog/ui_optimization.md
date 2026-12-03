@@ -1,4 +1,4 @@
-#UI Optimization
+# UI Optimization
 
 We have decided to concentrate us on one of our three modes for our optimization which is the Student Mode with its flashcards. 
 Realizing that choosing suitable flashcards to learn is in no way trivial, we had the objective to optimize this. 
