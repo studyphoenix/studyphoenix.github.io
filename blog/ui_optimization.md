@@ -13,4 +13,4 @@ with the ILP solver Gurobi. (ILP model with Gurobi can be seen [here](https://gi
 
 For our final design we had to add a score system for every flashcard to monitor its importance for the user. 
 The importance changes with every answer to the flashcard and also updates when the flashcard wasn't chosen for many rounds. 
-This is not directly a part of the ILP but still essential to give an optimal solution to our problem. 
+This is not directly part of the ILP but still essential to give an optimal solution to our problem. 
