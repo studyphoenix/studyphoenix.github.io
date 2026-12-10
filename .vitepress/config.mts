@@ -22,6 +22,7 @@ export default defineConfig({
                         { text: 'Needfinding (M1)', link: '/needfinding' },
                         { text: 'Ideation (M2)', link: '/ideation' },
                         { text: 'Lo-Fi Prototype (M2)', link: '/low-fidelity-prototype' },
+                        { text: 'UI Optimization (M3)', link: '/ui-optimization' },
                         { text: 'Hi-Fi Prototype', link: '/high-fidelity-prototype' },
                         { text: 'Final Presentation', link: '/final-presentation' },
                         { text: 'Evalutation', link: '/evaluation' },
