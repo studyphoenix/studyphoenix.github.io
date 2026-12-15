@@ -2,8 +2,13 @@
 Ever since the mid-fidelity prototype was done we've continued to work on the project. We enhanced the flashcard sorting order by applying ILP Optimization from our previous milestone. Then, to further improve the application we've designed 2 different iterations of the same UI element and A/B tested it. There were some problems with AI integration and browser caching, but in the end it worked out.
 
 ## Interaction Flow
-will fill this section later
-
+The first thing you see when you start our prototype is a nice "welcome" page with the login window as well as a short demonstration of the prototype's main features.
+![Login Window](/assets/ms4/loginscreen.png)
+![Study Modes](/assets/ms4/studymodes.png)
+After you log in, you are met with 2 main options: 
+- Open the asset manager to upload scripts, exercises, solutions and slides
+- Open the subject list, choose a subject and get right into studying
+![Welcome Page](/assets/ms4/welcomepage.png)
 
 ## What worked well
 In the end, our the vast majority of our features worked as intended, even if there were some bugs and edge cases here and there. A/B testing worked somewhat well and confirmed our hypothesis about which user interface is better. 
