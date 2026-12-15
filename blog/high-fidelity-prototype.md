@@ -9,6 +9,19 @@ After you log in, you are met with 2 main options:
 - Open the asset manager to upload scripts, exercises, solutions and slides
 - Open the subject list, choose a subject and get right into studying
 ![Welcome Page](/assets/ms4/welcomepage.png)
+When you navigate to one of the subjects, you will be sent to a tech tree overview of it. Or, if you haven't generated it yet, you will see an empty page and a button to change that. The generation will only properly work if you have uploaded and associated a script for the subject or something similar.
+![Tech Tree](/assets/ms4/techtree.png)
+You can then Select a Subtopic (a Node in the Techtree) and start a new chat or open an existing one in one of the 3 study modes. Here is a quick overview of what each study mode is intended for and what functionality it has:
+![Professor Mode](/assets/ms4/professor.png)
+Professor mode is intended for learning new things with the help of the AI agent and the script. The agent will periodically make sure that you are closely studying the topic by asking you relevant questions that test whether you are still keeping up with its explanation. There are also conveniently placed shortcut buttons to quicken your interaction.
+![Student Mode](/assets/ms4/student.png)
+Student mode allows you to repeat the things you have learned with the professor mode by generating flashcards based on them. If you can't answer correctly, you have the opportunity to discuss the content of the flashcard with an AI agent to make sure that you understand why your answer was wrong and what the right answer was, before you proceed to the next flashcard.
+![Detective Mode](/assets/ms4/detective.png)
+Detective mode is made for solving exercises. You should try and solve them yourself and can use the AI to correct you solutions. If you're unsure on how to proceed, you can always ask the AI agent for a hint (which can also be done by a built-in button), explanation of a specific concept, etc. There is also the "source only" toggle, which makes it so that all the answers from the AI are purely based on the materials you uploaded and linked to the subject. Very useful if you don't want the agent to make assumptions based on what it was trained on.
+
+When a new week comes and you get new slides, and maybe an updated script, you can add those new materials and update the tech tree to be up-to-date with the materials. And then the loop goes on: you study new things with the professor, solve exercises with the detective, and repeat known things with the student. 
+That's how StudyPhoenix works.
+![StudyPhoenix.exe](/assets/ms4/thatshowstudyphoenixworks.jpg)
 
 ## What worked well
 In the end, our the vast majority of our features worked as intended, even if there were some bugs and edge cases here and there. A/B testing worked somewhat well and confirmed our hypothesis about which user interface is better. 
