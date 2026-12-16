@@ -27,9 +27,9 @@ That's how StudyPhoenix works.
 In the end, our the vast majority of our features worked as intended, even if there were some bugs and edge cases here and there. A/B testing worked somewhat well and confirmed our hypothesis about which user interface is better. 
 
 ## What could be improved / What didn't work / What we would do differently
-Our biggest issue was communication, as it very often turns out to be in project like these. Sometimes it was some issues not assigned to anyone, sometimes there were simple misunderstandings due to different levels of experience with development of a webapp. We did, however, eventually manage to properly organize ourselves.
+Our biggest issue was communication, as it very often turns out to be in projects like these. Sometimes it was some issues not assigned to anyone, sometimes there were simple misunderstandings due to different levels of experience with in WebDev. We did, however, eventually manage to properly organize ourselves.
 Another problem that should be addressed is that we ended up expecting too much of users in the A/B study. Many testers were confused because of the sparse explanations. We made too many assumptions about the users' prior knowledge and skills when it comes to interaction with computer interfaces. Despite this, our study results turned out to be quite insightful. We also did everything to ensure little to no bias in the study.
-Some critical bugs (fortunately, now fixed) that snuck in, have however slightly skewed a few of our results, but since it affected both versions, It did not have a very big impact on the data (But still, we would have liked to avoid that).
+Some critical bugs (fixed now, fortunately) that snuck in, have however slightly skewed a few of our results, but since it affected both versions, it did not have a very big impact on the data (But still, we would have liked to avoid that).
 We struggled quite a bit with work distribution, some members of the team wanted to get things done quickly, whereas others took a more relaxed approach, and underestimated the amount of work that is required to complete a project due to a lack of much prior experience in working on (group)-projects.
 
 ## What Questions remain about User Studies and Hi-Fi Prototypes
