@@ -1,3 +1,7 @@
 # Final presentation
 
-The final video can be found [here](https://nc.picloud.janishutz.com/s/RDsa7QHEta3gQs9)
+The final video can be found [here](https://aka.janishutz.com/hci-report)
+
+The final presentation:
+
+[The final presentation](/assets/ms4/presentation.pdf)
