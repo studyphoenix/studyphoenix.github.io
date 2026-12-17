@@ -6,4 +6,3 @@ StudyPhoenix is a studying platform with a variety of features that ensure smoot
 - Detective mode, whose purpose is to help you solve exercises and understand them.
 - Asset manager, which ensures frictionless material integration with the rest of the features.
 
-This page will eventually contain usage documentation, but for now the project is still in prototype phase.
