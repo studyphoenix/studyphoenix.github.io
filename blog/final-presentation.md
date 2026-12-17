@@ -1,7 +1,4 @@
 # Final presentation
 
-```
-TODO
-```
+Both the final video and presentation can be found [here](https://aka.janishutz.com/hci-report)
 
-Link to the final slides / video and a short wrap-up
