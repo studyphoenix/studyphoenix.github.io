@@ -1,4 +1,4 @@
-# Study Phoenix
+# StudyPhoenix
 StudyPhoenix is a studying platform with a variety of features that ensure smooth studying. Currently Study Phoenix offers:
 - A techtree that has an intuitive and easy-to-navigate structure. It allows you to organize your studies.
 - Professor mode, which is designed for you to learn new topics and difficult concepts with AI assistance.
