@@ -5,4 +5,3 @@ StudyPhoenix is a studying platform with a variety of features that ensure smoot
 - Student mode, which has integrated AI generated flashcards. The intention is for you to review the things you have studied in professor mode.
 - Detective mode, whose purpose is to help you solve exercises and understand them.
 - Asset manager, which ensures frictionless material integration with the rest of the features.
-
