@@ -5,7 +5,7 @@ layout: home
 hero:
   name: "StudyPhoenix Blog"
   text: ""
-  tagline: Project reflection and docs for StudyPhoenix"
+  tagline: Project reflection and docs for StudyPhoenix
   actions:
     - theme: brand
       text: Blog
