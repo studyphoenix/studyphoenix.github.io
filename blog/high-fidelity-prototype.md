@@ -21,7 +21,7 @@ Detective mode is made for solving exercises. You should try and solve them your
 
 When a new week comes and you get new slides, and maybe an updated script, you can add those new materials and update the tech tree to be up-to-date with the materials. And then the loop goes on: you study new things with the professor, solve exercises with the detective, and repeat known things with the student. 
 That's how StudyPhoenix works.
-![StudyPhoenix.exe](/assets/ms4/thatshowstudyphoenixworks.jpg)
+<!--![StudyPhoenix.exe](/assets/ms4/thatshowstudyphoenixworks.jpg)-->
 
 ## What worked well
 In the end, our the vast majority of our features worked as intended, even if there were some bugs and edge cases here and there. A/B testing worked somewhat well and confirmed our hypothesis about which user interface is better. 
